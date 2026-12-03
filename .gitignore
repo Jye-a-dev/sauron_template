@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+target/
+dist/
+pkg/
+src/styles/generated.css
+
+# Environment files
+.env
+.env*.local
+!.env.example
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

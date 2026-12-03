@@ -1,0 +1,4 @@
+{
+  "*.rs": "rustfmt --edition 2024",
+  "*.{ts,tsx,js,mjs,cjs,css,html,json,md}": "prettier --write"
+}

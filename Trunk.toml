@@ -1,0 +1,12 @@
+[build]
+target = "index.html"
+dist = "dist"
+public_url = "/"
+
+[serve]
+addresses = ["0.0.0.0"]
+port = 5000
+open = false
+
+[watch]
+ignore = ["dist", "node_modules", "target", ".git"]
